@@ -21,7 +21,7 @@
 
 <br>
 
-## ✦ Sobre mim
+## ✦ About me
 
 Sou **estudante de Engenharia de Software** e **estagiário**, dando os primeiros passos na carreira como desenvolvedor.
 Trabalho principalmente com **Java e Spring Boot** no back-end e **React com TypeScript** no front-end, e gosto de construir aplicações completas, do banco de dados à interface, com atenção à **segurança, organização e boas práticas**.
