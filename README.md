@@ -8,8 +8,8 @@
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:SEUEMAIL@gmail.com"><img src="https://img.shields.io/badge/E--mail-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://www.linkedin.com/in/pedro-henrique-ribeiro-sales-75617b254"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:pedrorsales12803@gmail.com"><img src="https://img.shields.io/badge/E--mail-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 <a href="https://github.com/pedrohrscode?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-0D1117?style=for-the-badge&logo=github&logoColor=F5C542" alt="Repositórios" /></a>
 
 <br><br>
@@ -21,7 +21,7 @@
 
 <br>
 
-## ✦ About me
+## ✦ Sobre mim
 
 Sou **estudante de Engenharia de Software** e **estagiário**, dando os primeiros passos na carreira como desenvolvedor.
 Trabalho principalmente com **Java e Spring Boot** no back-end e **React com TypeScript** no front-end, e gosto de construir aplicações completas, do banco de dados à interface, com atenção à **segurança, organização e boas práticas**.
